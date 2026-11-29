@@ -17,7 +17,7 @@ class HuffmanTree {
         HuffmanTree(const HuffmanTree&) = delete;
         HuffmanTree& operator=(const HuffmanTree&) = delete;
 
-        void construir(const FrequencyCounter* contador);
+        void construir(const FrequencyCounter& contador);
         const HuffmanNode* getRaiz() const;
         bool isEmpty() const;
         void clear();
